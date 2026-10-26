@@ -1,2 +1,2 @@
-[[home]]
+[[Home]]
 [[Visão geral]]
