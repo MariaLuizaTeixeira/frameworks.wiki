@@ -2,7 +2,7 @@
 
 Para utilizar o framework Anali-Z é necessário ter instalados os seguintes programas:
 
-**Visual Studio Code (VS Code):** editor utilizado para visualizar e editar os arquivos do projeto.
+**Visual Studio Code (VS Code):** editor utilizado para visualizar e editar os arquivos do projeto.<br>
 **XAMPP:** ambiente que disponibiliza Apache e MySql para executar o sistema localmente.
 
 **Passo 1:** Acesse o site oficial, baixe o instalador e siga as instruções de instalação.
@@ -20,6 +20,6 @@ mkdir framework-indicadores
 **Passo 6:** Com o apache e o MySQL ativos, abra o navegador e acesse: 
 http://localhost/framework-indicadores
 
-**Resultado esperado:**
+**Resultado esperado:**<br>
 Após concluir essas etapas, o ambiente estará configurado para o desenvolvimento e execução do framework.
 Será possível trabalhar na implementação dos cálculos automatizados de indicadores, processamento de dados históricos e análise de séries temporais, utilizando o ambiente local disponibilizado pelo XAMPP.
