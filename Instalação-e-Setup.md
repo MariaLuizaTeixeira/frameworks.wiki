@@ -1,7 +1,9 @@
 # Guia de instalação
 
 Para utilizar o framework Anali-Z é necessário ter instalados os seguintes programas:
+
 Visual Studio Code (VS Code): editor utilizado para visualizar e editar os arquivos do projeto.
+
 XAMPP: ambiente que disponibiliza Apache e MySql para executar o sistema localmente.
 
 **Passo 1:** Acesse o site oficial, baixe o instalador e siga as instruções de instalação.
