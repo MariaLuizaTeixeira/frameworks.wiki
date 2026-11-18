@@ -15,7 +15,7 @@ Para utilizar o framework Anali-Z é necessário ter instalados os seguintes pro
 cd C:\xampp\htdocs<br>
 mkdir framework-indicadores
 
-**Passo 5:** Abra o VS Code, clique em _File > Open Folder_ e selecione a pasta framework-indicadores.
+**Passo 5:** Abra o VS Code, clique em _File > Open Folder_ e selecione a pasta _**framework-indicadores.**_
 
 **Passo 6:** Com o apache e o MySQL ativos, abra o navegador e acesse: 
 http://localhost/framework-indicadores
