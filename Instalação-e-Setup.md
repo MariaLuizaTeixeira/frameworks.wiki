@@ -11,8 +11,8 @@ Para utilizar o framework Anali-Z é necessário ter instalados os seguintes pro
 
 **Passo 3:** Abra o painel de controle do XAMPP, clique em Start no Apache e clique em Start no MySQL.
 
-**Passo 4:** Crie uma pasta para o framework executando esses comandos no terminal:
-cd C:\xampp\htdocs
+**Passo 4:** Crie uma pasta para o framework executando esses comandos no terminal:<br>
+cd C:\xampp\htdocs<br>
 mkdir framework-indicadores
 
 **Passo 5:** Abra o VS Code, clique em _File > Open Folder_ e selecione a pasta framework-indicadores.
